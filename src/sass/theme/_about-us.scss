@@ -1,0 +1,87 @@
+.about-us-page{
+
+    // breadcrumb section
+    .breadcrumb-section{
+        .breadcrumb-content{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 50vh;
+            .breadcrumb-title-wrapper{
+                h1{
+                    // font-size: 52px;
+                    color: #000000;
+                }
+            }
+            .breadcrumb-par{
+                p{
+                    padding-right: 2.5rem;
+                    color: #686868;
+                }
+            }
+        }
+    }
+
+    // factseeker staff
+    .factseeker-staff{
+        padding-bottom: 80px;
+            .staff-carousel{
+                .item{
+                    .wrapper{
+                        width: 80%;
+                         .wrapper-img{
+                             img{
+                                border: 1px solid white;
+                                border-radius: 360px;
+                            }
+                        }
+                           .staff-details{
+                              .p{  
+                              color: #1C1C1C;  
+                            }
+                        }
+                    }
+
+                }
+                
+
+            }  
+    }
+    
+    //our supporters
+    .supporters-section{
+        .supporters-content{
+            .supporters-description{
+                p{
+                    color:#686868;
+                }
+            }
+        }
+    }
+
+    // slpi and fact seeker
+    .slpi-and-factseeker{
+        .slpi-content{
+            .slpi-content-par{
+                p{
+                    color: #686868;
+                    padding-right:2rem ;
+                    text-align: justify;
+                }
+            }
+        }
+    }
+
+    // goals and objectives
+    .goals-and-objectives{
+        .goals-and-objective-content{
+            .objective-par{
+                p{
+                    color: #686868;
+                    padding-right:2rem ;
+                    text-align: justify;
+                }
+            }
+        }
+    }
+}

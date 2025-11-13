@@ -1,0 +1,189 @@
+.methodology{
+    // section fact seeker meter
+    .fact-seeker-meter{
+        .fact-seeker-content{
+            border: 1px solid white;
+            border-radius: 10px;
+            background-color:#F8F8F8 ;
+            .fact-seeker-meter-details{
+                .fact-seeker-meter-title{
+                    h1{
+                        color: #CE0000;
+                    }
+                }
+                .fact-seeker-meter-par{
+                    p{
+                        color:#686868 ;
+                        text-align: center;
+                        padding: 1rem 2rem;
+
+                        @include media-breakpoint-down(md){
+                            padding: 0.5rem;
+                            text-align: justify;
+                        }
+                    }
+                }
+            }
+            .fact-checked-meters{
+                padding-left: 100px;
+                padding-right: 100px;
+
+                @include media-breakpoint-down(lg){
+                    padding-left: 0px;
+                    padding-right: 0px;
+                }
+                .row{
+                    padding-left: 50px;
+                    padding-right: 50px;
+
+                    @include media-breakpoint-down(lg){
+                        padding-left: 0px;
+                        padding-right: 0px;
+                    }
+
+                    .fact-impeession-set{
+                        .wrapper{
+                            .wrapper-img{
+                                img{
+                                    width: 80px;
+                                }
+                            }
+                            .card-body{
+                                .card-title{
+                                    
+                                   @include media-breakpoint-down(lg){
+                                    font-size: 12px;
+                                   }
+                                }
+                            }
+                        }
+                    }
+
+                }
+               
+            }
+        }
+    }
+
+    // section our process
+    .our-process{
+        .our-process-content{
+            .title-our-process{
+                h1{
+                    color: #CE0000; 
+                }
+            }
+            .our-process-par{
+                p{
+                    color:#686868 ;
+                }
+            }
+            .process-set{
+                .process-set-row{
+                   padding: 3rem 7rem;
+                   @include media-breakpoint-down(lg){
+                     padding-left: 0px;
+                     padding-right: 0px;
+                   }
+                }
+            }
+        }
+    }
+
+    // section methodology
+    .section-methodology{
+      .methodology-content{
+        .methodology-description{
+            .methodology-par-one{
+                p{
+                    color:#686868;
+                }
+            }
+            .methodlogy-par-two{
+                p{
+                    color:#686868;
+                }
+            }
+        }
+      }
+    }
+
+    //section criteria
+    .criteria{
+        .criteria-content{
+            .Criteria-paragraph{
+                    ul{
+                        li{
+                         color: #686868;
+                        }
+                    }
+            }
+        }
+    }
+
+    //verification process 
+    .verification-process{
+        .verification-content{
+            .verification-description-set{
+                p{
+                    color: #686868;
+                }
+            }
+        }
+    }
+
+    // preparing for the presentation
+    .preparing-for-presentation{
+        .preparing-content{
+            .presentation-description{
+                p{
+                    color: #686868;
+                }
+            }
+        }
+    }
+
+    // section-editing
+    .section-editing{
+        .editing-content{
+            .editing-decription{
+                p{
+                    color: #686868;
+                }
+            }
+        }
+    }
+
+    // section publishing
+    .section-publishing{
+        .publishing-content{
+            .publishing-description{
+                p{
+                    color: #686868;
+                }
+            }
+        }
+    }
+
+    // section correction
+    .section-correction{
+        .correction-content{
+            .correction-description{
+                p{
+                    color: #686868;
+                }
+            }
+        }
+    }
+
+    // encourage views and suggestions
+    .section-encourage{
+        .encourage-content{
+            .encourage-description{
+                p{
+                    color: #686868;
+                }
+            }
+        }
+    }
+}

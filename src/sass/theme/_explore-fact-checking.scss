@@ -1,0 +1,122 @@
+.explore-fact-checking{
+    padding-bottom: 60px;
+
+    // main section
+    .main-section{
+        .main-content-wrapper{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 50vh;
+
+            @include media-breakpoint-down(md){
+                height: auto;
+                padding-left:1rem;
+
+            }
+            .main-content-description{
+                .main-content-par{
+                    font-weight: 500;
+                    line-height: 24px;
+                    color: #686868;
+                }
+            }
+        }
+    }
+
+    // training post section
+    .training-post-section{
+        .training-title{
+            p{
+                font-size: 16px;
+            }
+        }
+        .post-collection{
+            display: flex;
+            flex-wrap: wrap;
+            .col{
+                .post-card{
+                    display: flex;
+                    flex-direction: column;
+                    height: 100%;
+                    border: 1px solid #00000080 ;
+                    border-radius: 5px;
+
+                    .card-img{
+                        border: 1px solid white;
+                        border-radius: 10px;
+                        img{
+                            width: 100%;
+                            border-radius: 10px;
+                        }
+                    }
+                    .card-body{
+                        flex-grow: 1;
+                        .card-title{
+                            color: #FDBE01;
+                            font-size: 25px;
+                        }
+                        .btn-learnmore{
+                            text-align: start;
+                            color: #242424;
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    // tips & Advices section
+    .tips-and-advices-section{
+        .section-titles{
+           .tip-and-advices{
+            p{
+                font-size: 16px;
+            }
+           }
+           .fact-checking-studies{
+             p{
+                font-size: 16px;
+             }
+           }
+        }
+        .tips-advice-post-collection{
+            .advice-collection{
+                display: flex;
+                flex-wrap: wrap;
+                .col{
+                    .advice-card{
+                        display: flex;
+                        flex-direction: column;
+                        height: 100%;
+                        border: 1px solid #00000080 ;
+                        border-radius: 5px;
+                        .card-img{
+                            border: 1px solid white;
+                            border-radius: 10px;
+                            img{
+                                width: 100%;
+                                border-radius: 10px;
+                            }
+                        }
+                        .card-body{
+                            flex-grow: 1;
+                            .card-title{
+                                color: #FDBE01;
+                                font-size: 25px;
+                            }
+                            .btn-lernmore{
+                                text-align: start;
+                                color: #242424;
+    
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+       
+    }
+}

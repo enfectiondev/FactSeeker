@@ -1,0 +1,42 @@
+.explore-fact-checking-single{
+    .single-explore{
+         padding-top: 50px;
+         padding-bottom: 50px;
+
+         .short-paragraph{
+            padding-right: 20px;
+            p{
+                font-size: 22px;
+            }
+         }
+         .publish-details{
+            .publisher-name{
+                p{
+                    color:#686868 ;
+                    font-size: 18px;
+                }
+            }
+            .publish-date{
+                p{
+                    color:#686868 ;
+                    font-size: 18px; 
+                }
+            }
+           }
+         .content-thumbnail-img{
+            padding-top: 20px;
+            padding-bottom: 20px;
+            img{
+                width: 100%;
+            }
+           }
+         .news-main-paragraph{
+            padding-top: 20px;
+            padding-bottom: 20px;
+            p{
+                color: #686868;
+                text-align: left;
+            }
+           }
+    }
+}

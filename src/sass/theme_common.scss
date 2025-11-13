@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+//Custom Scroll Bar
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    background-color: #fff;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background-color: $color-5;
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+}
+
+* {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+a {
+    text-decoration: none;
+}
+
+
+.h1-tag {
+    font-size: 64px;
+
+    @include media-breakpoint-down(xxl) {
+        font-size: 58px;
+    }
+
+    @include media-breakpoint-down(md) {
+        font-size: 35px;
+    }
+}
+
+.h2-tag {
+    font-size: 48px;
+
+    @include media-breakpoint-down(xxl) {
+        font-size: 40px;
+    }
+
+    @include media-breakpoint-down(md) {
+        font-size: 28px;
+    }
+}
+
+.h3-tag {
+    font-size: 32px;
+
+    @include media-breakpoint-down(xxl) {
+        font-size: 28px;
+    }
+
+    @include media-breakpoint-down(md) {
+        font-size: 24px;
+    }
+}
+
+.h4-tag {
+    font-size: 24px;
+
+    @include media-breakpoint-down(md) {
+        font-size: 20px;
+    }
+}
+
+p {
+    font-size: 16px;
+}

@@ -1,0 +1,486 @@
+// .page-content {
+//     &.product-archive {
+//         min-height: 900px;
+
+//         .hero-section {
+//             height: 300px;
+//             background-color: $color-2;
+//             display: flex;
+//             align-items: flex-end;
+
+//             @include media-breakpoint-down(md) {
+//                 height: 250px;
+//             }
+
+//             .search-form {
+//                 padding-bottom: 30px;
+
+//                 .input-group {
+//                     @include media-breakpoint-down(md) {
+//                         display: block;
+//                     }
+
+//                     .form-control {
+//                         border: unset;
+//                         border-radius: 0px;
+//                         border-bottom-left-radius: 20px;
+//                         line-height: 30px;
+
+//                         @include media-breakpoint-down(md) {
+//                             width: 100%;
+//                             border-top-right-radius: 20px;
+//                         }
+
+//                         &:focus {
+//                             box-shadow: none;
+//                         }
+//                     }
+
+//                     .btn-wrap {
+//                         background-color: #fff;
+//                         border-top-right-radius: 20px;
+
+//                         @include media-breakpoint-down(md) {
+//                             background-color: unset;
+//                             padding-top: 10px;
+//                         }
+
+//                         .btn {
+//                             display: flex;
+//                             align-items: center;
+//                             line-height: 30px;
+
+//                             @include media-breakpoint-down(md) {
+//                                 justify-content: center;
+//                                 margin: 0 auto;
+//                             }
+
+//                             &:focus {
+//                                 box-shadow: none;
+//                             }
+
+//                             &.btn-search {
+//                                 background-color: $color-1;
+//                                 color: $color-4;
+//                                 font-size: 15px;
+//                                 font-weight: 600;
+//                                 border-radius: 0px;
+//                                 border-top-right-radius: 20px;
+//                                 border-bottom-left-radius: 20px;
+//                                 padding: 10px 35px;
+//                                 letter-spacing: 1px;
+
+//                                 @include media-breakpoint-down(md) {
+//                                     padding: 6px 30px;
+//                                 }
+
+//                                 i {
+//                                     padding-left: 5px;
+//                                 }
+//                             }
+//                         }
+//                     }
+
+//                 }
+//             }
+//         }
+
+//         .products-section {
+//             padding: 60px 0px;
+
+//             @include media-breakpoint-down(md) {
+//                 padding: 30px 0px;
+//             }
+
+//             .border-line {
+//                 border-right: 2px solid #CCCCCC;
+
+//                 @include media-breakpoint-down(md) {
+//                     border-right: unset;
+//                 }
+//             }
+
+//             .filter-col {
+//                 padding-right: 30px;
+
+//                 @include media-breakpoint-down(md) {
+//                     display: none;
+//                 }
+
+//                 .col-title {
+//                     padding-bottom: 30px;
+
+//                     @include media-breakpoint-down(md) {
+//                         padding-bottom: 15px;
+//                     }
+
+//                     .h4-tag {
+//                         color: $color-5;
+//                         font-weight: 700;
+//                     }
+//                 }
+
+//                 .categories {
+//                     @include media-breakpoint-down(md) {
+//                         display: none;
+//                     }
+
+//                     .btn {
+//                         &:focus {
+//                             box-shadow: none;
+//                         }
+
+//                         &.btn-category {
+//                             text-align: left;
+//                             font-size: 16px;
+//                             margin-bottom: 10px;
+//                         }
+//                     }
+
+//                     .taxonomy-filter-item {
+//                         cursor: pointer;
+//                         transition: all 0.3s;
+
+//                         &.active {
+//                             background-color: $color-1;
+//                             color: $color-4;
+//                             border-radius: 0 20px;
+//                             // padding-left: 36px;
+//                             text-align: center;
+//                         }
+//                     }
+
+//                     .sub-taxonomy-filter-item {
+//                         display: none;
+//                     }
+//                 }
+//             }
+
+//             .filter-col-mobile {
+//                 display: none;
+
+//                 @include media-breakpoint-down(md) {
+//                     display: block;
+//                 }
+
+//                 .categories-mobile {
+//                     .accordion {
+//                         .accordion-item {
+//                             border: 1px solid $color-1;
+//                             border-radius: 0px 15px;
+
+//                             .accordion-header {
+
+//                                 .accordion-button {
+//                                     color: $color-5;
+//                                     font-size: 18px;
+//                                     font-weight: 700;
+//                                     border-radius: 0px 15px;
+
+//                                     &:focus {
+//                                         box-shadow: none;
+//                                     }
+//                                 }
+
+//                                 .accordion-button:not(.collapsed) {
+//                                     background-color: $color-4;
+//                                     box-shadow: inset 0 -1px 0 #63B32E;
+//                                 }
+//                             }
+
+//                             .accordion-body {
+//                                 .btn {
+//                                     &:focus {
+//                                         box-shadow: none;
+//                                     }
+
+//                                     &.btn-category {
+//                                         text-align: left;
+//                                         font-size: 16px;
+//                                         margin-bottom: 10px;
+//                                     }
+//                                 }
+
+//                                 .taxonomy-filter-item {
+//                                     cursor: pointer;
+//                                     transition: all 0.3s;
+            
+//                                     &.active {
+//                                         background-color: $color-1;
+//                                         color: $color-4;
+//                                         border-radius: 0 20px;
+//                                         text-align: center;
+//                                     }
+//                                 }
+
+//                                 .sub-taxonomy-filter-item{
+//                                     text-align: left;
+//                                     padding-left: 30px;
+//                                     &.active {
+//                                         background-color: $color-4;
+//                                         color: $color-1;
+//                                     }
+//                                 }
+//                             }
+//                         }
+//                     }
+//                 }
+//             }
+
+//             .product-col {
+//                 padding-left: 40px;
+//                 min-height: 1300px;
+
+//                 @include media-breakpoint-down(md) {
+//                     padding-left: 0px;
+//                     min-height: auto;
+//                 }
+
+//                 .col-title {
+//                     padding-bottom: 15px;
+//                     @include media-breakpoint-down(md) {
+//                         display: none;
+//                     }
+
+//                     .h4-tag {
+//                         color: $color-5;
+//                         font-weight: 700;
+//                     }
+//                 }
+
+//                 .button-group {
+//                     padding-bottom: 15px;
+//                     display: flex;
+//                     flex-wrap: wrap;
+
+//                     .btn {
+//                         &:focus {
+//                             box-shadow: none;
+//                         }
+
+//                         &.btn-sub-taxonomy {
+//                             color: $color-5;
+//                             font-size: 16px;
+//                             font-weight: 400;
+//                         }
+
+//                         &.active {
+//                             background-color: #fff;
+//                             color: $color-1;
+//                         }
+
+//                         &.sub-taxonomy-filter-item {
+//                             transition: all 0.3s;
+//                         }
+
+//                         &.btn-sub-taxonomy-mb{
+//                             display: none;
+//                         }
+//                     }
+//                 }
+
+//                 .product-list {
+//                     padding-bottom: 50px;
+
+//                     @include media-breakpoint-down(md) {
+//                         padding-bottom: 0px;
+//                         padding-top: 15px;
+//                     }
+
+//                     .product-item {
+//                         .card {
+//                             border: 1px solid $color-1;
+//                             border-radius: 15px;
+
+//                             .card-img-wrap {
+//                                 padding: 10px;
+//                             }
+
+//                             .card-body {
+//                                 text-align: center;
+
+//                                 .card-title {
+//                                     color: $color-5;
+//                                     font-size: 15px;
+//                                     font-weight: 700;
+//                                 }
+
+//                                 .btn-wrap {
+//                                     .btn {
+//                                         &:focus {
+//                                             box-shadow: none;
+//                                         }
+
+//                                         background-color: $color-1;
+//                                         border-radius: 20px;
+//                                         padding: 8px 20px;
+//                                         @include media-breakpoint-down(md) {
+//                                             padding: 8px 15px;
+//                                         }
+
+//                                         &.inquire {
+//                                             color: $color-4;
+//                                             font-size: 14px;
+//                                             font-weight: 400;
+//                                             @include media-breakpoint-down(md) {
+//                                                 font-size: 13px;
+//                                             }
+//                                         }
+//                                     }
+//                                 }
+//                             }
+//                         }
+//                     }
+//                 }
+
+//                 .modal {
+//                     .modal-content {
+//                         border: unset;
+//                         border-radius: 15px;
+
+//                         .modal-header {
+//                             padding: 20px 50px;
+//                             @include media-breakpoint-down(md) {
+//                                 padding: 20px;
+//                             }
+
+//                             .h3-tag {
+//                                 color: $color-5;
+//                                 font-weight: 700;
+//                                 margin-bottom: 0px;
+//                             }
+//                         }
+
+//                         .modal-body {
+//                             padding: 50px;
+//                             border: unset;
+//                             border-radius: 15px;
+//                             @include media-breakpoint-down(md) {
+//                                 padding: 20px;
+//                             }
+
+//                             .form{
+//                                 .form-label{
+//                                     color: #000;
+//                                     font-size: 16px;
+//                                     font-weight: 600;
+
+//                                     @include media-breakpoint-down(md) {
+//                                         font-size: 14px;
+//                                     }
+//                                 }
+
+//                                 .form-control{
+//                                     border: 1px solid #63B32E;
+//                                     border-radius: 10px;
+//                                     background-color: #fff;
+
+//                                     &:focus{
+//                                         box-shadow: unset;
+//                                     }
+
+//                                     &::-webkit-input-placeholder {
+//                                         /* Edge */
+//                                         color: #7E7E7E;
+
+//                                         @include media-breakpoint-down(md) {
+//                                             font-size: 14px;
+//                                         }
+//                                     }
+
+//                                     &:-ms-input-placeholder {
+//                                         /* Internet Explorer 10-11 */
+//                                         color: #7E7E7E;
+
+//                                         @include media-breakpoint-down(md) {
+//                                             font-size: 14px;
+//                                         }
+//                                     }
+
+//                                     &::placeholder {
+//                                         color: #7E7E7E;
+
+//                                         @include media-breakpoint-down(md) {
+//                                             font-size: 14px;
+//                                         }
+//                                     }
+//                                 }
+
+//                                 .btn-inquire{
+//                                     font-size: 16px;
+//                                     padding: 10px 40px;
+//                                     border-radius: 15px;
+//                                     color: #fff;
+//                                     background-color: #63B32E;
+//                                     border: 1px solid #63B32E;
+
+//                                     &:focus{
+//                                         box-shadow: unset;
+//                                     }
+
+//                                     @include media-breakpoint-down(md) {
+//                                         font-size: 14px;
+//                                     }
+
+//                                     &:hover {
+//                                         color: #63B32E;
+//                                         background-color: #fff;
+//                                         border: 1px solid #63B32E;
+//                                         box-shadow: unset;
+//                                     }    
+//                                 }
+//                             }
+//                         }
+//                     }
+//                 }
+
+//                 .paginationjs {
+//                     margin: 0 auto;
+//                     justify-content: center;
+
+//                     .paginationjs-pages {
+//                         padding-top: 40px;
+
+//                         li {
+//                             border-color: $color-1;
+//                         }
+//                     }
+
+//                     .paginationjs-page {
+//                         &.active {
+//                             a {
+//                                 background: $color-2;
+
+//                                 &:hover {
+//                                     background: $color-3;
+//                                 }
+//                             }
+//                         }
+
+//                         a {
+//                             transition: all 0.3s;
+
+//                             &:hover {
+//                                 background: #63b32e2d;
+//                             }
+//                         }
+
+//                         li {
+//                             border-color: $color-1;
+//                         }
+//                     }
+
+//                     .paginationjs-next {
+//                         a {
+//                             transition: all 0.3s;
+
+//                             &:hover {
+//                                 background: #63b32e2d;
+//                             }
+//                         }
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// }
